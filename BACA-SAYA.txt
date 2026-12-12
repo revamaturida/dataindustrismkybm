@@ -1,0 +1,23 @@
+PETA MITRA INDUSTRI - SMK BUDI MANDIRI TANJUNGSARI
+
+CARA MEMBUKA
+1. Ekstrak file ZIP (klik kanan > Extract All).
+2. Buka index.html dengan Chrome atau Edge, lalu login.
+
+ISI FOLDER
+index.html          halaman login dan halaman utama
+css/style.css       tampilan
+js/login.js         pemeriksaan login
+js/app.js           fungsi peta, formulir, simpan, hapus
+js/data.js          data awal industri (terenkripsi)
+js/wilayah.js       garis provinsi untuk peta sederhana
+assets/logo-smk.png logo sekolah
+
+KEAMANAN
+- Data di js/data.js dan di browser disimpan terenkripsi.
+- Login tetap aktif selama tab belum ditutup. Klik "Keluar" setelah selesai,
+  terutama di komputer bersama.
+- Password angka 8 digit tergolong lemah; ganti dengan yang lebih panjang
+  sebelum dipasang di internet.
+- File "Simpan cadangan" dan "Unduh Excel" TIDAK terenkripsi.
+- Hapus versi lama tanpa login, karena datanya masih terbuka.
